@@ -1,0 +1,173 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Auto Playbook · 20245 &amp; 19429</title>
+<link rel="icon" href="/Visualizer/favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f4f8; --card:#ffffff; --ink:#151a24; --dim:#596274; --line:#d9dde6; --soft:#eceef4;
+  --uv:#6d28d9; --ir:#c2410c; --on:#6d28d9; --onink:#ffffff;
+  --sim:#6d28d9; --simbg:#eee6fb; --proven:#1a7a44; --provenbg:#e1f2e7;
+  --fd:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --fb:"IBM Plex Sans",system-ui,sans-serif;
+  --fm:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f131a; --card:#171d27; --ink:#e7ebf2; --dim:#9aa4b5; --line:#2a3240; --soft:#1e2531;
+  --uv:#b794ff; --ir:#fb923c; --on:#b794ff; --onink:#14101f;
+  --sim:#c4a6ff; --simbg:#271d3d; --proven:#6fd39a; --provenbg:#16301f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f131a; --card:#171d27; --ink:#e7ebf2; --dim:#9aa4b5; --line:#2a3240; --soft:#1e2531;
+  --uv:#b794ff; --ir:#fb923c; --on:#b794ff; --onink:#14101f;
+  --sim:#c4a6ff; --simbg:#271d3d; --proven:#6fd39a; --provenbg:#16301f; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--fb);margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:22px 48px;display:grid;gap:18px}
+a{color:var(--uv);font-weight:600;text-decoration:none} a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--uv);outline-offset:2px;border-radius:4px}
+h1{font:700 2.3rem/1 var(--fd);margin:0;text-wrap:balance;max-width:760px;width:100%;justify-self:center}
+h1 .uv{color:var(--uv)} h1 .ir{color:var(--ir)}
+.go{display:flex;flex-wrap:wrap;gap:10px;max-width:760px;width:100%;justify-self:center}
+.go a{flex:1 1 220px;display:grid;gap:2px;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.go a b{font:700 1.3rem/1.1 var(--fd);color:var(--uv)} .go a span{font-size:.88rem;font-weight:400;color:var(--dim)}
+.go a:hover{text-decoration:none;border-color:var(--uv)}
+.t{display:inline-block;font:700 .64rem/1.55 var(--fm);letter-spacing:.06em;padding:0 5px;border-radius:4px;vertical-align:1px}
+.t.sim{color:var(--sim);background:var(--simbg)} .t.proven{color:var(--proven);background:var(--provenbg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start;gap:14px;max-width:760px;margin:0 auto;width:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card video{display:block;width:100%;aspect-ratio:1/1;background:#1f1f1f;object-fit:contain}
+.top{padding:10px 12px 8px;display:flex;align-items:center;gap:8px}
+.top h3{font:700 1.5rem/1 var(--fd);margin:0}
+.body{padding:8px 12px 12px;display:grid;gap:8px}
+.cap{margin:0;font-size:.9rem;font-variant-numeric:tabular-nums}
+.sws{display:grid;gap:6px}
+.sw{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);align-items:center;gap:8px}
+.sw .lab{font:700 .8rem/1.1 var(--fd);text-transform:uppercase;letter-spacing:.05em;color:var(--dim)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:2px;gap:2px}
+.seg button{font:600 .8rem/1.2 var(--fb);color:var(--ink);background:transparent;border:0;border-radius:6px;padding:6px 4px;cursor:pointer;min-height:32px}
+.seg button[aria-pressed="true"]{background:var(--on);color:var(--onink)}
+details.more summary{cursor:pointer;color:var(--uv);font-weight:600;font-size:.9rem}
+details.more[open] summary{margin-bottom:8px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.stats div{background:var(--soft);border-radius:8px;padding:5px 8px;text-align:center}
+.stats b{display:block;font:700 1.4rem/1.1 var(--fd);font-variant-numeric:tabular-nums}
+.stats span{font-size:.7rem;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+details.more ul{margin:.5rem 0;padding-left:1.1rem;font-size:.88rem} details.more li{margin:.2rem 0}
+.links{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.9rem}
+</style>
+<div class="wrap">
+<h1>Auto Playbook · <span class="uv">20245</span> &amp; <span class="ir">19429</span></h1>
+<nav class="go" aria-label="Running Auto with us">
+  <a href="https://mona-shores-ftc-robotics.github.io/Visualizer/with-us.html"><b>Send us your Auto</b><span>Your team number and your .pp, code or a note</span></a>
+  <a href="https://mona-shores-ftc-robotics.github.io/Visualizer/match.html"><b>Plan with us</b><span>Our Auto beside yours, on one field</span></a>
+</nav>
+<div class="cards">
+<article class="card" id="r-solo" data-key="0">
+  <div class="top"><h3>R-Solo</h3></div>
+  <video src="s/r-solo--0--both.mp4" autoplay muted loop playsinline preload="metadata" aria-label="R-Solo, the chosen scenario, at 3× speed"></video>
+  <div class="body">
+    <p class="cap" aria-live="polite">2 TIPs by this robot</p>
+    <div class="sws"><div class="sw" data-i="0"><span class="lab">TIP 1</span><div class="seg" role="group" aria-label="TIP 1"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div></div>
+    <details class="more"><summary>Details</summary>
+      <div class="stats"><div><b>2</b><span>TIPs <span class="t sim">SIM</span></span></div><div><b>48–56</b><span>pts <span class="t sim">SIM</span></span></div></div>
+      <ul><li>Always TIPS FIRST, no Endgame row: parked by 23.3 s, or 20.5 s when TIP 1 misses <span class="t sim">SIM</span>.</li><li>Preloads fired turret-aimed from RIGHT_START (no drive up); the LEFT volley from its own spot 45 in out.</li><li>Fruitport Q42, the version before this one: 20245, 2 AUTO TIPs, 56 Auto points (FTCScout).</li><li>Partner dead on the LEFT start, or still there at 15 s: contact at about 10 s <span class="t sim">SIM</span>. Ask them to be off their start by 8 s.</li><li>Our preloads miss: 28–36 <span class="t sim">SIM</span>.</li></ul>
+      <div class="links"><a href="https://mona-shores-ftc-robotics.github.io/Visualizer/#team=master/r-solo.pp" target="_blank" rel="noopener">Watch in Visualizer ↗</a><a href="https://www.youtube.com/watch?v=wW1FrvaVe4E&amp;t=20817s" target="_blank" rel="noopener">2 TIPs: Fruitport Q42 ↗</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" id="nocross" data-key="0000">
+  <div class="top"><h3>NoCross</h3><span class="t proven">PROVEN</span></div>
+  <video src="s/nocross--0000--both.mp4" autoplay muted loop playsinline preload="metadata" aria-label="NoCross, the chosen scenario, at 3× speed"></video>
+  <div class="body">
+    <p class="cap" aria-live="polite">3 TIPs · no contact</p>
+    <div class="sws"><div class="sw" data-i="0"><span class="lab">R · If no TIP 2</span><div class="seg" role="group" aria-label="R · If no TIP 2"><button type="button" data-v="0" aria-pressed="true">Wait for partner</button><button type="button" data-v="1" aria-pressed="false">Cross &amp; fix</button></div></div><div class="sw" data-i="1"><span class="lab">TIP 2</span><div class="seg" role="group" aria-label="TIP 2"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="2"><span class="lab">L · If no TIP 1</span><div class="seg" role="group" aria-label="L · If no TIP 1"><button type="button" data-v="0" aria-pressed="true">Cross &amp; fix</button><button type="button" data-v="1" aria-pressed="false">Wait for partner fix</button></div></div><div class="sw" data-i="3"><span class="lab">TIP 1</span><div class="seg" role="group" aria-label="TIP 1"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div></div>
+    <details class="more"><summary>Details</summary>
+      <div class="stats"><div><b>2</b><span>TIPs <span class="t sim">SIM</span></span></div><div><b>56</b><span>pts <span class="t sim">SIM</span></span></div></div>
+      <ul><li>R now fires its preloads turret-aimed from RIGHT_START, with no drive up (biobuzz #1062).</li><li>The INIT time is how long each half waits for its partner's TIP: L until 9 s for TIP 1, R until 20 s for TIP 2. A partner who shoots later: set it to 6 s after their last preload.</li><li>L catches the human NECTAR during its volley and fires it at LEFT. With every TIP in, R fires a 4th volley to the end instead of parking (TIPS FIRST); PARK FIRST parks it <span class="t sim">SIM</span>.</li><li>Beside each other, R's CROSS AND FIX IT touches L at 23 s, so R stays on WAIT FOR PARTNER <span class="t sim">SIM</span>.</li><li>R, Fruitport playoff M7: 20245 with 10255 shooting LEFT, 2 AUTO TIPs, 56. L, Belding playoff M7: 19429, 2 AUTO TIPs, 56.</li></ul>
+      <div class="links"><a href="https://mona-shores-ftc-robotics.github.io/Visualizer/#team=master/r-no-cross.pp,l-no-cross.pp" target="_blank" rel="noopener">Watch in Visualizer ↗</a><a href="https://www.youtube.com/watch?v=wW1FrvaVe4E&amp;t=26810s" target="_blank" rel="noopener">R, 2 TIPs: Fruitport M7 ↗</a><a href="https://www.youtube.com/watch?v=RE0KNvjR07c&amp;t=21048s" target="_blank" rel="noopener">L, 2 TIPs: Belding M7 ↗</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" id="right-under" data-key="000">
+  <div class="top"><h3>RightUnderHive</h3></div>
+  <video src="s/right-under--000--both.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RightUnderHive, the chosen scenario, at 3× speed"></video>
+  <div class="body">
+    <p class="cap" aria-live="polite">3 TIPs · no contact</p>
+    <div class="sws"><div class="sw" data-i="0"><span class="lab">TIP 1</span><div class="seg" role="group" aria-label="TIP 1"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="1"><span class="lab">TIP 2</span><div class="seg" role="group" aria-label="TIP 2"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="2"><span class="lab">TIP 3</span><div class="seg" role="group" aria-label="TIP 3"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div></div>
+    <details class="more"><summary>Details</summary>
+      <div class="stats"><div><b>3</b><span>TIPs <span class="t sim">SIM</span></span></div><div><b>76</b><span>pts <span class="t sim">SIM</span></span></div></div>
+      <ul><li>R backs in at (14.5, 120), back to the alliance wall, done by 27.0 s (29.7 s at 20% slow); L parks nose-first by the wall at (14.5, 92.5), about 26.4 s. No contact <span class="t sim">SIM</span>.</li><li>Any one volley misses: 2 TIPs, 56 <span class="t sim">SIM</span>.</li><li>L dead on its start: R touches it at 11.6 s <span class="t sim">SIM</span>.</li><li>R's park is not yet run on a robot. A reworked R (TIP 1 look under the HIVE, super FLOWER pick) is on the StatesAutoExperiment branch, not here.</li></ul>
+      <div class="links"><a href="https://mona-shores-ftc-robotics.github.io/Visualizer/#team=master/r-right-under-hive.pp,l-right-under-hive.pp" target="_blank" rel="noopener">Watch in Visualizer ↗</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" id="lane" data-key="000">
+  <div class="top"><h3>LeftUnderHive</h3></div>
+  <video src="s/lane--000--both.mp4" autoplay muted loop playsinline preload="metadata" aria-label="LeftUnderHive, the chosen scenario, at 3× speed"></video>
+  <div class="body">
+    <p class="cap" aria-live="polite">3 TIPs · no contact</p>
+    <div class="sws"><div class="sw" data-i="0"><span class="lab">TIP 1</span><div class="seg" role="group" aria-label="TIP 1"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="1"><span class="lab">TIP 2</span><div class="seg" role="group" aria-label="TIP 2"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="2"><span class="lab">TIP 3</span><div class="seg" role="group" aria-label="TIP 3"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div></div>
+    <details class="more"><summary>Details</summary>
+      <div class="stats"><div><b>3</b><span>TIPs <span class="t sim">SIM</span></span></div><div><b>76</b><span>pts <span class="t sim">SIM</span></span></div></div>
+      <ul><li>R now fires its preloads turret-aimed from RIGHT_START, and its LEFT volley and NECTAR 1 from 3 in toward the wall, clear of a partner hiding under the HIVE (biobuzz #1064). Parked by 29.9 s (R) and 27.5 s (L) <span class="t sim">SIM</span>.</li><li>R catches both human NECTARs. NECTAR 2 never comes: R holds to 26 s, then parks <span class="t sim">SIM</span>.</li><li>R from the start and its NECTAR 2 catch are not yet run on a robot (robot test row 17).</li></ul>
+      <div class="links"><a href="https://mona-shores-ftc-robotics.github.io/Visualizer/#team=master/r-left-under-hive.pp,l-left-under-hive.pp" target="_blank" rel="noopener">Watch in Visualizer ↗</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" id="drag-wf" data-key="000">
+  <div class="top"><h3>Dragatrons + WallFlower</h3></div>
+  <video src="s/drag-wf--000--both.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Dragatrons + WallFlower, the chosen scenario, at 3× speed"></video>
+  <div class="body">
+    <p class="cap" aria-live="polite">3 TIPs · no contact</p>
+    <div class="sws"><div class="sw" data-i="0"><span class="lab">TIP 1</span><div class="seg" role="group" aria-label="TIP 1"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="1"><span class="lab">TIP 2</span><div class="seg" role="group" aria-label="TIP 2"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="2"><span class="lab">TIP 3</span><div class="seg" role="group" aria-label="TIP 3"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div></div>
+    <details class="more"><summary>Details</summary>
+      <div class="stats"><div><b>1–3</b><span>TIPs <span class="t sim">SIM</span></span></div><div><b>36–76</b><span>pts <span class="t sim">SIM</span></span></div></div>
+      <ul><li>Java sim, 5 runs beside each other: 56 typical (2 TIPs); both robots parked in every run, no contact <span class="t sim">SIM</span>.</li><li>TIP 1 misses: L crosses under the HIVE, fires at RIGHT, and parks by about 24 s <span class="t sim">SIM</span>.</li><li>A pair: both robots are ours, R-DragatronsWithPartner with this L. Always TIPS FIRST, no Endgame row.</li><li>L fires NECTAR 2 at RIGHT only while RIGHT is still up before 24.5 s; later, it keeps it and parks (biobuzz #1067).</li></ul>
+      <div class="links"><a href="https://mona-shores-ftc-robotics.github.io/Visualizer/#team=master/r-dragatrons-with-partner.pp,l-dragatron-wall-flower.pp" target="_blank" rel="noopener">Watch in Visualizer ↗</a></div>
+    </details>
+  </div>
+</article>
+<article class="card" id="drag-scoop" data-key="000">
+  <div class="top"><h3>Dragatrons + Scoop</h3></div>
+  <video src="s/drag-scoop--000--both.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Dragatrons + Scoop, the chosen scenario, at 3× speed"></video>
+  <div class="body">
+    <p class="cap" aria-live="polite">3 TIPs · no contact</p>
+    <div class="sws"><div class="sw" data-i="0"><span class="lab">TIP 1</span><div class="seg" role="group" aria-label="TIP 1"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="1"><span class="lab">TIP 2</span><div class="seg" role="group" aria-label="TIP 2"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div><div class="sw" data-i="2"><span class="lab">TIP 3</span><div class="seg" role="group" aria-label="TIP 3"><button type="button" data-v="0" aria-pressed="true">Lands</button><button type="button" data-v="1" aria-pressed="false">Misses</button></div></div></div>
+    <details class="more"><summary>Details</summary>
+      <div class="stats"><div><b>1–3</b><span>TIPs <span class="t sim">SIM</span></span></div><div><b>36–76</b><span>pts <span class="t sim">SIM</span></span></div></div>
+      <ul><li>Java sim, 5 runs beside each other: 56 typical (2 TIPs); both robots parked in every run, no contact <span class="t sim">SIM</span>.</li><li>TIP 1 misses: L crosses under the HIVE, fires at RIGHT, and parks by about 24 s <span class="t sim">SIM</span>.</li><li>A pair: both robots are ours, R-DragatronsWithPartner with this L. Always TIPS FIRST, no Endgame row.</li></ul>
+      <div class="links"><a href="https://mona-shores-ftc-robotics.github.io/Visualizer/#team=master/r-dragatrons-with-partner.pp,l-dragatrons-scoop.pp" target="_blank" rel="noopener">Watch in Visualizer ↗</a></div>
+    </details>
+  </div>
+</article>
+</div>
+</div>
+<script>
+{
+const DATA = {"r-solo": {"0": {"v": "s/r-solo--0--both.mp4", "c": "2 TIPs by this robot"}, "1": {"v": "s/r-solo--1--both.mp4", "c": "1 TIP by this robot"}}, "nocross": {"1000": {"v": "s/nocross--0000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "1001": {"v": "s/nocross--0001--both.mp4", "c": "1 TIP \u00b7 no contact"}, "1010": {"v": "s/nocross--0000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "1011": {"v": "s/nocross--0011--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "1100": {"v": "s/nocross--1100--both.mp4", "c": "2 TIPs \u00b7 contact at 23.0 s"}, "1101": {"v": "s/nocross--0001--both.mp4", "c": "1 TIP \u00b7 no contact"}, "1110": {"v": "s/nocross--1100--both.mp4", "c": "2 TIPs \u00b7 contact at 23.0 s"}, "1111": {"v": "s/nocross--0111--both.mp4", "c": "1 TIP \u00b7 no contact"}, "0000": {"v": "s/nocross--0000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "0100": {"v": "s/nocross--0100--both.mp4", "c": "1 TIP \u00b7 no contact"}, "0010": {"v": "s/nocross--0000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "0110": {"v": "s/nocross--0100--both.mp4", "c": "1 TIP \u00b7 no contact"}, "0001": {"v": "s/nocross--0001--both.mp4", "c": "1 TIP \u00b7 no contact"}, "0101": {"v": "s/nocross--0001--both.mp4", "c": "1 TIP \u00b7 no contact"}, "0011": {"v": "s/nocross--0011--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "0111": {"v": "s/nocross--0111--both.mp4", "c": "1 TIP \u00b7 no contact"}}, "right-under": {"100": {"v": "s/right-under--100--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "101": {"v": "s/right-under--100--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "110": {"v": "s/right-under--110--both.mp4", "c": "1 TIP \u00b7 no contact"}, "111": {"v": "s/right-under--110--both.mp4", "c": "1 TIP \u00b7 no contact"}, "000": {"v": "s/right-under--000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "010": {"v": "s/right-under--010--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "001": {"v": "s/right-under--001--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "011": {"v": "s/right-under--010--both.mp4", "c": "2 TIPs \u00b7 no contact"}}, "lane": {"100": {"v": "s/lane--100--both.mp4", "c": "R park; L cross under the HIVE, fire at RIGHT, and park. 1 TIP \u00b7 no contact"}, "101": {"v": "s/lane--100--both.mp4", "c": "R park; L cross under the HIVE, fire at RIGHT, and park. 1 TIP \u00b7 no contact"}, "110": {"v": "s/lane--100--both.mp4", "c": "R park; L cross under the HIVE, fire at RIGHT, and park. 1 TIP \u00b7 no contact"}, "111": {"v": "s/lane--100--both.mp4", "c": "R park; L cross under the HIVE, fire at RIGHT, and park. 1 TIP \u00b7 no contact"}, "000": {"v": "s/lane--000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "010": {"v": "s/lane--010--both.mp4", "c": "R park; L park, then fire at LEFT from the park if it is up. 2 TIPs \u00b7 no contact"}, "001": {"v": "s/lane--001--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "011": {"v": "s/lane--010--both.mp4", "c": "R park; L park, then fire at LEFT from the park if it is up. 2 TIPs \u00b7 no contact"}}, "drag-wf": {"000": {"v": "s/drag-wf--000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "001": {"v": "s/drag-wf--001--both.mp4", "c": "L stays parked. 2 TIPs \u00b7 no contact"}, "010": {"v": "s/drag-wf--010--both.mp4", "c": "L parks, then fires at LEFT from the park if it is up. 2 TIPs \u00b7 no contact"}, "011": {"v": "s/drag-wf--010--both.mp4", "c": "L parks, then fires at LEFT from the park if it is up. 2 TIPs \u00b7 no contact"}, "100": {"v": "s/drag-wf--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}, "101": {"v": "s/drag-wf--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}, "110": {"v": "s/drag-wf--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}, "111": {"v": "s/drag-wf--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}}, "drag-scoop": {"000": {"v": "s/drag-scoop--000--both.mp4", "c": "3 TIPs \u00b7 no contact"}, "001": {"v": "s/drag-scoop--001--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "010": {"v": "s/drag-scoop--010--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "011": {"v": "s/drag-scoop--010--both.mp4", "c": "2 TIPs \u00b7 no contact"}, "100": {"v": "s/drag-scoop--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}, "101": {"v": "s/drag-scoop--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}, "110": {"v": "s/drag-scoop--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}, "111": {"v": "s/drag-scoop--100--both.mp4", "c": "L crosses under the HIVE, fires at RIGHT, and parks. 1 TIP \u00b7 no contact"}}};
+document.querySelectorAll(".card").forEach((card) => {
+  const sc = DATA[card.id];
+  const video = card.querySelector("video");
+  const cap = card.querySelector(".cap");
+  card.querySelectorAll(".sw").forEach((sw) => {
+    const i = Number(sw.dataset.i);
+    sw.querySelectorAll("button").forEach((b) => {
+      b.addEventListener("click", () => {
+        sw.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        const key = card.dataset.key.split("");
+        key[i] = b.dataset.v;
+        card.dataset.key = key.join("");
+        const s = sc[card.dataset.key];
+        if (!s) return;
+        cap.textContent = s.c;
+        if (!video.src.endsWith(s.v)) {
+          video.src = s.v;
+          video.play().catch(() => {});
+        }
+      });
+    });
+  });
+});
+}
+</script>
+
+</body></html>
